@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body{
+    background-image: url("../img/fonddd.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    display: flex;
+    margin: 0;
+}
+.Tarjeta{
+    display:flex ;
+    gap: 30px;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #cdffec;
+    border-radius:  10px 100px;
+    box-shadow: 5px 5px 5px 5px
+    rgba(255, 170, 234, 0.671);
+    font-family: "Indie Flower";
+    text-align: center;
+
+
+}
+
+.col-foto img {
+    width: 200px;
+    border-radius: 50%;
+    text-align: center;
+    border: 3px  #ff8991 solid;
+
+}
+.col-info{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    text-align: center;
+}
+
+.tecnologias{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    text-align: center;
+}
+
+.tecnologias li{
+    background: #a0e4d3;
+    color: #ff8991;
+    padding: 4px 12px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease, color 0.3 ease;
+    text-align: center;
+
+}
+
+.tecnologias li:hover{
+    background:#ff8991;
+    color: #a0e4d3;
+    cursor: pointer;
+    text-align: center;
+
+}
+
+.redes{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    text-align: center;
+}
+
+.redes li{
+    background: #ff8991;
+    color:#a0e4d3;
+    padding: 4px 12px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease, color 0.3 ease;
+    text-align: center;
+    text-decoration: none;
+
+}
+
+.redes li:hover{
+    background:#a0e4d3;
+    color: #ff8991;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+
+}
+
+.redes a{
+    color: #a0e4d3;
+}
+
+.redes a:hover{
+    color: #ff8991;
+}
